@@ -1,0 +1,30 @@
+# Your private data: photos, database, login secret key
+data/
+.secret_key
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+
+# Model files are too large for GitHub (see README > Models to recreate them)
+models/*
+!models/README.txt
+*.onnx
+*.pt
+*.npy
+
+# Dependencies and build output
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+
+# Downloads and local tooling
+*.zip
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+.claude/

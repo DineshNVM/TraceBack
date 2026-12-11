@@ -1,0 +1,226 @@
+{
+ "desk": [
+  {
+   "category": "table",
+   "confidence": 0.86,
+   "box": [
+    0.145,
+    0.5222222222222223,
+    0.46125,
+    0.7711111111111111
+   ],
+   "position": "Near the monitor, in the middle left of the frame."
+  },
+  {
+   "category": "monitor",
+   "confidence": 0.91,
+   "box": [
+    0.190625,
+    0.32666666666666666,
+    0.346875,
+    0.5311111111111111
+   ],
+   "position": "Near the lamp, in the middle left of the frame."
+  },
+  {
+   "category": "lamp",
+   "confidence": 0.77,
+   "box": [
+    0.4,
+    0.3888888888888889,
+    0.45,
+    0.5311111111111111
+   ],
+   "position": "On the desk, towards the right side."
+  },
+  {
+   "category": "bed",
+   "confidence": 0.93,
+   "box": [
+    0.475,
+    0.5333333333333333,
+    0.9625,
+    0.9511111111111111
+   ],
+   "position": "Near the plant, in the lower right of the frame."
+  },
+  {
+   "category": "headphones",
+   "confidence": 0.83,
+   "box": [
+    0.3443375,
+    0.5121177777777778,
+    0.41191249999999996,
+    0.576
+   ],
+   "position": "On the desk, towards the right side."
+  },
+  {
+   "category": "keys",
+   "confidence": 0.71,
+   "box": [
+    0.305,
+    0.5453333333333333,
+    0.345,
+    0.5808888888888888
+   ],
+   "position": "On the desk, near the middle."
+  },
+  {
+   "category": "bottle",
+   "confidence": 0.88,
+   "box": [
+    0.425875,
+    0.4666666666666667,
+    0.442875,
+    0.5733333333333334
+   ],
+   "position": "On the desk, towards the right side."
+  },
+  {
+   "category": "phone",
+   "confidence": 0.86,
+   "box": [
+    0.677425,
+    0.6692,
+    0.722575,
+    0.7733333333333333
+   ],
+   "position": "On the bed, near the middle."
+  },
+  {
+   "category": "chair",
+   "confidence": 0.81,
+   "box": [
+    0.146875,
+    0.5777777777777777,
+    0.265625,
+    0.8711111111111111
+   ],
+   "position": "Near the table, in the lower left of the frame."
+  },
+  {
+   "category": "plant",
+   "confidence": 0.74,
+   "box": [
+    0.8809375,
+    0.6711111111111111,
+    0.98875,
+    0.9777777777777777
+   ],
+   "position": "On the bed, towards the right side."
+  }
+ ],
+ "bed": [
+  {
+   "category": "table",
+   "confidence": 0.86,
+   "box": [
+    0.145,
+    0.5222222222222223,
+    0.46125,
+    0.7711111111111111
+   ],
+   "position": "Near the monitor, in the middle left of the frame."
+  },
+  {
+   "category": "monitor",
+   "confidence": 0.91,
+   "box": [
+    0.190625,
+    0.32666666666666666,
+    0.346875,
+    0.5311111111111111
+   ],
+   "position": "Near the lamp, in the middle left of the frame."
+  },
+  {
+   "category": "lamp",
+   "confidence": 0.77,
+   "box": [
+    0.4,
+    0.3888888888888889,
+    0.45,
+    0.5311111111111111
+   ],
+   "position": "On the desk, towards the right side."
+  },
+  {
+   "category": "bed",
+   "confidence": 0.93,
+   "box": [
+    0.475,
+    0.5333333333333333,
+    0.9625,
+    0.9511111111111111
+   ],
+   "position": "Near the plant, in the lower right of the frame."
+  },
+  {
+   "category": "headphones",
+   "confidence": 0.91,
+   "box": [
+    0.5895125,
+    0.7124199999999999,
+    0.6729875,
+    0.7913333333333333
+   ],
+   "position": "On the bed, towards the left side."
+  },
+  {
+   "category": "bottle",
+   "confidence": 0.84,
+   "box": [
+    0.8149062499999999,
+    0.5844444444444444,
+    0.8350937500000001,
+    0.7111111111111111
+   ],
+   "position": "On the bed, towards the right side."
+  },
+  {
+   "category": "glasses",
+   "confidence": 0.46,
+   "box": [
+    0.32299999999999995,
+    0.5495555555555556,
+    0.377,
+    0.5771111111111111
+   ],
+   "position": "On the desk, towards the right side."
+  },
+  {
+   "category": "chair",
+   "confidence": 0.81,
+   "box": [
+    0.146875,
+    0.5777777777777777,
+    0.265625,
+    0.8711111111111111
+   ],
+   "position": "Near the table, in the lower left of the frame."
+  },
+  {
+   "category": "plant",
+   "confidence": 0.74,
+   "box": [
+    0.8809375,
+    0.6711111111111111,
+    0.98875,
+    0.9777777777777777
+   ],
+   "position": "On the bed, towards the right side."
+  },
+  {
+   "category": "backpack",
+   "confidence": 0.85,
+   "box": [
+    0.0684375,
+    0.7797777777777777,
+    0.1440625,
+    0.9777777777777777
+   ],
+   "position": "Low in the frame, possibly on the floor (left side)."
+  }
+ ]
+}
