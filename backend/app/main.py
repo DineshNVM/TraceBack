@@ -64,3 +64,23 @@ def health():
 
 for r in (auth.router, rooms.router, objects.router, misc.router):
     app.include_router(r)
+
+
+# ---- production: serve the built website (frontend/dist) from this same server --------------------
+# `npm run build` in frontend/ creates dist/. In development the Vite dev server is used instead.
+from pathlib import Path  # noqa: E402
+
+from fastapi.responses import FileResponse  # noqa: E402
+
+_DIST = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+if (_DIST / "index.html").is_file():
+    @app.get("/{path:path}", include_in_schema=False)
+    def _website(path: str):
+        if path.startswith("api/"):
+            return JSONResponse(status_code=404, content={"detail": "Not Found"})
+        f = (_DIST / path).resolve()
+        if path and f.is_file() and _DIST in f.parents:
+            # hashed build assets never change; index.html must always be fresh
+            cache = "public, max-age=31536000, immutable" if path.startswith("assets/") else "no-cache"
+            return FileResponse(f, headers={"Cache-Control": cache})
+        return FileResponse(_DIST / "index.html", headers={"Cache-Control": "no-cache"})   # app routes

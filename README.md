@@ -42,6 +42,21 @@ backend/.venv/Scripts/python backend/tests/test_flow.py
 
 ---
 
+## Share it publicly (free, from your own PC)
+
+`scripts/start_public.ps1` serves the built website and the API from one server and opens a free
+**Cloudflare quick tunnel**, which gives a public `https://….trycloudflare.com` link (https is required for
+the camera to work on other devices):
+
+```powershell
+winget install Cloudflare.cloudflared          # once
+powershell -ExecutionPolicy Bypass -File scripts\start_public.ps1
+```
+
+The script downloads the models and builds the website if needed. The link works while the script runs
+(press Ctrl+C to stop) and **changes every time it starts**. Photos stay on your PC. Anyone with the link
+can create an account on your server, so share it only with people you trust.
+
 ## Models
 
 Inference runs on **ONNX files through OpenCV's DNN module**, so the server
