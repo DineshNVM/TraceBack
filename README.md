@@ -45,7 +45,15 @@ backend/.venv/Scripts/python backend/tests/test_flow.py
 ## Models
 
 Inference runs on **ONNX files through OpenCV's DNN module**, so the server
-needs no PyTorch. The files live in `models/`:
+needs no PyTorch. The files live in `models/`. They are not stored in git (two of them are over GitHub's 100 MB
+limit); they are published as assets of the GitHub Release **`models-v1`**. Download them with:
+
+```bash
+python scripts/fetch_models.py      # standard library only; skips files already present
+```
+
+Run this once after cloning, and as a build step when deploying.
+
 
 | File | Purpose |
 |---|---|
